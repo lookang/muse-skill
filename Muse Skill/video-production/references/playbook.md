@@ -34,3 +34,32 @@ footage and hover (156) had footage — footage helps, entity+question+short
 length matter too. Native portrait, captions clear of UI, sound-off readable
 in 1s, Related Video + description link, paired footage/diagram test over
 10-15 Shorts judged on retention and long-form clicks.
+
+## Post-launch diagnostic: impressions → CTR → retention (22 Dec 2026)
+Adopted after truth-checking "how i FORCED YouTube to push my videos"
+(1OkdIivVRyU): adopt the diagnostic, reject any "trust score / warm-up /
+settings unlock" framing. YouTube Help attributes recommendations to
+viewer personalisation + per-video performance (click/ignore, average view
+duration and % viewed, satisfaction), plus topic interest, competition and
+seasonality. Made-for-kids is a legal audience declaration, never an
+algorithm lever; feature-eligibility verification unlocks features, not
+reach. For an established channel the bottleneck is long-form reach x
+retention, not account trust.
+
+For each long-form at 24 h and 7 d, read Studio Analytics → Reach and
+classify before changing anything:
+1. Low impressions — not being shown. Test, in order: topic demand,
+   competition, search/browse match (title/description clarity), Shorts
+   transfer (Related Video set?). Fix topic/packaging/funnel, not settings.
+2. Impressions healthy, CTR low (context: half of YouTube sits at 2-10%;
+   compare by traffic source, Search runs higher than Home) — packaging
+   not clicked. Test title/thumbnail variants; thumbnail text complements
+   the title, never repeats it.
+3. CTR healthy, view duration / % viewed low — promise not delivered fast
+   enough. Fix hook, first-30 s payoff and pacing; clickbait packaging is
+   recommended less.
+4. CTR falling while impressions grow — reach expanding beyond the core
+   audience; that is success. Judge by views and watch-hours, not CTR alone.
+
+Record the classification in the launch report; change one variable at a
+time so the next check can attribute the effect.
