@@ -1,0 +1,15 @@
+# QC checklist (all must pass before creator review)
+- [ ] Claim audit complete; every claim sourced/dated/licensed or labelled
+- [ ] Thesis retellable in one sentence; signposts + recaps present
+- [ ] Hook <=5s; first frame sound-off readable (Shorts)
+- [ ] No static hold >6s; visual change cadence measured
+- [ ] Depiction check: right entity/count/icon per item, units converted
+- [ ] Evidence large, highlight tracks spoken words, URLs legible
+- [ ] Voice engine + reference provenance stated; sample approved
+- [ ] Mouth audit: 0 mouth-open in silence; speaker unmistakable per cue
+- [ ] Joins seamless; narration joins smooth (no sudden voice/tempo change)
+- [ ] Loudness ~-16 LUFS, true peak <=-1 dBTP, no black >=0.5s
+- [ ] Contact sheet + full-res edge frames inspected (no stray lines/overlaps)
+- [ ] Thumbnail readable at 320px; title/thumbnail different hooks
+- [ ] Description: sources, chapters, credits/licences, <=3 hashtags (long-form)
+- [ ] AI disclosure set; upload visibility as approved; duplicate-check done
