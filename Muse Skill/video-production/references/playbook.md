@@ -64,7 +64,7 @@ classify before changing anything:
 Record the classification in the launch report; change one variable at a
 time so the next check can attribute the effect.
 
-## Code-video repos (23 Dec 2026)
+## Code-video repos — 23 Dec 2026
 Install none wholesale (skill folders on engines we already run;
 marketing-videos = paid Higgsfield/Epidemic, motion-lab = no licence,
 cinematic/escapement = single-commit examples). Adopt: measure
@@ -90,3 +90,35 @@ tools/steps list Shorts, channel promo, tutorial chapter menus.
 Proof fixes: fewer cards (2x3) or larger type — card sub-text/tags must
 read at phone size; hero footage must be clean, no tiny burned-in labels
 from a source video (clean original or tighter crop).
+
+## Retention autopsy, outlier ratio, pre-upload checks (23 Dec 2026)
+Adopted in original form after evaluating a third-party YouTube agent
+skill pack (install nothing: paid host, conflicting instruction set,
+mostly weaker duplicates). Three techniques:
+
+1. **Retention-drop autopsy** — closes the diagnostic loop. Recent
+   long-form at the 7-day check, retention data from the Analytics API
+   (never hand-transcribed off the Studio graph, never the whole back
+   catalogue). Rank steepest falls against the video's own median
+   per-interval slide, opening intro slide excluded. For each flagged
+   interval pull transcript/cues + visual state and name one cause
+   (promise delayed, taxonomy dump, static visual, repeated recap,
+   jargon before example, audio dip). Keep a persistent
+   retention-notes file per series/format; the next script brief must
+   read it and state how it avoids the top recurring causes; verify on
+   the following video and retire countermeasures that do not work.
+2. **Outlier ratio** — candidate views ÷ median views of comparable
+   recent uploads on the same channel (same format/age window, at
+   least ~3 comparators). Record ratio with absolute views and age;
+   roughly ≥3x flags study, then judge. Study entity/question/
+   packaging/opening grammar and rebuild original; ratio nominates,
+   truth-check decides. Apply to own channel when picking formats to
+   repeat.
+3. **Mechanical pre-upload checks** — scripted QC on the upload kit
+   before upload: title ≤100 chars with entity+question in roughly
+   the first 40–50 chars (phone truncation); chapters start 00:00,
+   ≥3, ascending, ≥10s each; description ≤5,000 chars with resolving
+   source/credit links; tags ≤~500 chars total; ≤15 hashtags (first
+   three display); thumbnail legible at 320px; captions present;
+   AI disclosure set; playlist chosen; end-screen/Related Video/pin
+   listed as creator Studio taps.

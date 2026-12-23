@@ -10,6 +10,10 @@ teacher tutorial, animated dialogue, or funnel Short.
 2. **Package before production.** Title + thumbnail are two different
    curiosity hooks. Thumbnail: big recognisable face/subject, <=7 words,
    readable at 320px. Shorts title: named entity + plot question, number second.
+   Hunting references/ideas: rank by outlier ratio (views ÷ median views of
+   comparable recent uploads on that channel, same format/age, >=3
+   comparators), recorded with absolute views and age; ~>=3x flags study,
+   truth-check decides. Apply to own channel when picking formats to repeat.
 3. **One thesis, linear spine.** Insider/confession hook in 5s, claim ->
    receipt -> plain English -> implication, caveat at full weight (never a
    footnote), binary closing question. Tutorials: finished result in 30s,
@@ -45,6 +49,19 @@ teacher tutorial, animated dialogue, or funnel Short.
     public. AI disclosure for synthetic voices/animation. Blog post with embed
     near top; social posts with 3-4 frames, hashtags on X; verify live on the
     destination, not the scheduler. Pin/Related Video/end screen are Studio taps.
+    Before upload, run mechanical checks on the kit: title <=100 chars with
+    entity+question in roughly the first 40-50 (phone truncation); chapters
+    start 00:00, >=3, ascending, >=10s each; description <=5,000 chars with
+    resolving source/credit links; tags <=~500 chars total; <=15 hashtags
+    (first three display); captions present; playlist chosen.
+11. **Post-launch: diagnose, then autopsy.** At 24h/7d classify impressions
+    -> CTR -> retention before changing anything (one variable at a time).
+    At 7d, retention-drop autopsy on recent long-form: Analytics API data
+    (never hand-transcribed), steepest falls ranked against the video's own
+    median per-interval slide (intro slide excluded), transcript + visual
+    state pulled at each drop, one named cause each. Log to a persistent
+    retention-notes file; the next script brief must read it and state how
+    it avoids the top recurring causes, verified on the following video.
 
 ## Formats
 - Documentary explainer 8-20 min (watch-hours), dense news report 5-7 min,
