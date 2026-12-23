@@ -122,3 +122,25 @@ mostly weaker duplicates). Three techniques:
    three display); thumbnail legible at 320px; captions present;
    AI disclosure set; playlist chosen; end-screen/Related Video/pin
    listed as creator Studio taps.
+
+## Contested-drop news format (Fireship aPqG5OIbiJo, 23 Dec 2026)
+1.08M views/~11.4h but 0.56x channel median at check: distribution x
+pre-existing demand x controversy, not a trick. Adopted original:
+- One metaphor names an abstract restriction and carries title +
+  thumbnail visual + act structure; if it needs explaining, drop it.
+- Three-part contract in ~30s, branding delayed: can do / won't do /
+  my test. Receipts first, escalating restriction list second (item
+  angering core audience last), own-test payoff after controversy.
+- Publish within 24-48h of a contested drop affecting teachers/SLS;
+  debate is the traffic source; truth-check never waived, vendor
+  benchmarks labelled vendor-chosen.
+- Maker's argument fairly, then named counter-voices with receipts,
+  then own test decides (surname-only for ordinary commenters).
+- Recurring house benchmark across videos: same simulation rebuilt
+  by each new model/tool, scored, anti-overfit variant, running
+  scoreboard. Payoff is a thing built, not an opinion.
+- CTA/sponsor only after payoff, inside the video's metaphor,
+  disclosed, short.
+- Reject manipulated person-in-costume thumbnails, unverified hype
+  superlatives, joke hyperbole overstating claims. No copied
+  jokes/assets.
