@@ -51,6 +51,13 @@ teacher tutorial, animated dialogue, or funnel Short.
   teacher tutorial (searchable task), animated dialogue (easy lines, one idea
   per line, speakers answer each other), funnel Short native portrait
   1080x1920, 12-18s ideal, one misconception, Related Video to long-form.
+- Editorial-grid list/demo Short (approved 23 Dec 2026): off-white
+  editorial layout, heavy headline with one lime word, rounded hero
+  window of actual clean footage (no burned-in labels) with lime
+  progress bar, numbered card grid with lime NOW highlight stepping
+  per beat, last card featured; fewer cards (2x3) or larger type so
+  card text reads on a phone. For capability demos/list Shorts/promo/
+  chapter menus — not documentary, dialogue, or productive noticing.
 - Shorts are discovery only (zero qualified watch-hours); judge formats over
   10-15 Shorts by retention/clicks, not 1.5h views.
 

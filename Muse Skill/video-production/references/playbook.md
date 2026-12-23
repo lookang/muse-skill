@@ -63,3 +63,30 @@ classify before changing anything:
 
 Record the classification in the launch report; change one variable at a
 time so the next check can attribute the effect.
+
+## Code-video repos (23 Dec 2026)
+Install none wholesale (skill folders on engines we already run;
+marketing-videos = paid Higgsfield/Epidemic, motion-lab = no licence,
+cinematic/escapement = single-commit examples). Adopt: measure
+reference grammar first; look bible + persistent backdrop/chrome;
+named shot recipes; no linear easing, springs, text revealed by
+40-60% then held, beat-line cuts; single timeline file driving
+picture+score; layout QA probe (2 stills/scene) + exposure check;
+cold-viewer jury + credits CSV; seeded-RNG determinism; FFmpeg order
+trim>jumpcut>speed>captions>overlay; Blender one-render-at-a-time
+with director critique.
+
+## Editorial-grid list/demo Shorts (23 Dec 2026, approved)
+List/demo format from a reference sample's grammar, rebuilt original with
+own footage; not for documentary/dialogue/productive-noticing (hero
+window shrinks the phenomenon). Off-white background, header row
+(handle/series), two-line heavy headline with one lime-highlighted word,
+one-line subhead; rounded hero window with actual footage, "LIVE DEMO"
+label, subtle push-in, lime progress bar on its bottom edge; numbered
+card grid with lime "NOW" pill/outline stepping one card per beat, last
+card featured black/lime; small-caps footer; soft tick per step,
+narration only if it stays a list/demo. Fits capability demos,
+tools/steps list Shorts, channel promo, tutorial chapter menus.
+Proof fixes: fewer cards (2x3) or larger type — card sub-text/tags must
+read at phone size; hero footage must be clean, no tiny burned-in labels
+from a source video (clean original or tighter crop).
